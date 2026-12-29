@@ -1,4 +1,4 @@
-# Simple Clustering Algorithms
+# Clustering Algorithms
 
 A collection of Python implementations and Jupyter notebooks exploring fundamental clustering algorithms in **unsupervised machine learning**. This repository contains practical demonstrations using small numerical examples and synthetic datasets, along with visualizations to understand how different clustering techniques work.
 
